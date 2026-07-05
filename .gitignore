@@ -1,0 +1,48 @@
+# Python / Backend
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+*.so
+.eggs/
+*.sqlite3
+*.db
+
+# Environment variables (NEVER commit secrets)
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+.npm/
+*.log
+npm-debug.log*
+
+# IDE & OS
+.DS_Store
+.idea/
+.vscode/settings.json
+*.swp
+*.swo
+Thumbs.db
+
+# Docker volumes
+data/
+postgres_data/
+
+# Test artifacts
+.coverage
+htmlcov/
+.pytest_cache/
